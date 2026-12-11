@@ -1,0 +1,342 @@
+[
+  {
+    "file": "inv_01.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1Z0",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/254",
+      "invoice_date": "2026-10-17",
+      "taxable_value": 34300.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1715.0,
+      "total_amount": 36015.0
+    }
+  },
+  {
+    "file": "inv_02.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "TX/26-27/196",
+      "invoice_date": "2026-10-21",
+      "taxable_value": 30800.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1540.0,
+      "total_amount": 32340.0
+    }
+  },
+  {
+    "file": "inv_03.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/138",
+      "invoice_date": "2026-11-25",
+      "taxable_value": 23200.0,
+      "cgst": 1392.0,
+      "sgst": 1392.0,
+      "igst": 0.0,
+      "total_amount": 25984.0
+    }
+  },
+  {
+    "file": "inv_04.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1Z0",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/192",
+      "invoice_date": "2026-09-27",
+      "taxable_value": 22700.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1135.0,
+      "total_amount": 23835.0
+    }
+  },
+  {
+    "file": "inv_05.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/328",
+      "invoice_date": "2026-09-23",
+      "taxable_value": 4100.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 738.0,
+      "total_amount": 4838.0
+    }
+  },
+  {
+    "file": "inv_06.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/150",
+      "invoice_date": "2026-11-08",
+      "taxable_value": 3300.0,
+      "cgst": 297.0,
+      "sgst": 297.0,
+      "igst": 0.0,
+      "total_amount": 3894.0
+    }
+  },
+  {
+    "file": "inv_07.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1Z0",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/529",
+      "invoice_date": "2026-11-18",
+      "taxable_value": 28600.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1430.0,
+      "total_amount": 30030.0
+    }
+  },
+  {
+    "file": "inv_08.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/673",
+      "invoice_date": "2026-11-13",
+      "taxable_value": 6200.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1116.0,
+      "total_amount": 7316.0
+    }
+  },
+  {
+    "file": "inv_09.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "TX/26-27/292",
+      "invoice_date": "2026-10-20",
+      "taxable_value": 5900.0,
+      "cgst": 531.0,
+      "sgst": 531.0,
+      "igst": 0.0,
+      "total_amount": 6962.0
+    }
+  },
+  {
+    "file": "inv_10.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1Z0",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/677",
+      "invoice_date": "2026-11-29",
+      "taxable_value": 32600.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1630.0,
+      "total_amount": 34230.0
+    }
+  },
+  {
+    "file": "inv_11.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "TX/26-27/644",
+      "invoice_date": "2026-10-13",
+      "taxable_value": 17000.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 2040.0,
+      "total_amount": 19040.0
+    }
+  },
+  {
+    "file": "inv_12.pdf",
+    "defect": "clean",
+    "expected_status": "AUTO-APPROVE",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/470",
+      "invoice_date": "2026-10-29",
+      "taxable_value": 13700.0,
+      "cgst": 342.5,
+      "sgst": 342.5,
+      "igst": 0.0,
+      "total_amount": 14385.0
+    }
+  },
+  {
+    "file": "inv_13.pdf",
+    "defect": "bad_total",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1Z0",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/183",
+      "invoice_date": "2026-09-24",
+      "taxable_value": 16300.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 2934.0,
+      "total_amount": 19709.0
+    }
+  },
+  {
+    "file": "inv_14.pdf",
+    "defect": "bad_total",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "TX/26-27/559",
+      "invoice_date": "2026-10-31",
+      "taxable_value": 32100.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1605.0,
+      "total_amount": 33755.0
+    }
+  },
+  {
+    "file": "inv_15.pdf",
+    "defect": "bad_gstin",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZA",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/268",
+      "invoice_date": "2026-10-24",
+      "taxable_value": 8700.0,
+      "cgst": 522.0,
+      "sgst": 522.0,
+      "igst": 0.0,
+      "total_amount": 9744.0
+    }
+  },
+  {
+    "file": "inv_16.pdf",
+    "defect": "bad_gstin",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Nandi Plastics & Pipes",
+      "vendor_gstin": "29LMNOP4321Q1ZA",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/784",
+      "invoice_date": "2026-11-27",
+      "taxable_value": 29500.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 5310.0,
+      "total_amount": 34810.0
+    }
+  },
+  {
+    "file": "inv_17.pdf",
+    "defect": "wrong_tax_split",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "SB/26-27/811",
+      "invoice_date": "2026-10-23",
+      "taxable_value": 31400.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 3768.0,
+      "total_amount": 35168.0
+    }
+  },
+  {
+    "file": "inv_18.pdf",
+    "defect": "wrong_buyer",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Sahyadri Packaging Pvt Ltd",
+      "vendor_gstin": "27PQRSX5678K1ZY",
+      "buyer_gstin": "27QWERT4321A1ZB",
+      "invoice_number": "SB/26-27/170",
+      "invoice_date": "2026-11-25",
+      "taxable_value": 14800.0,
+      "cgst": 888.0,
+      "sgst": 888.0,
+      "igst": 0.0,
+      "total_amount": 16576.0
+    }
+  },
+  {
+    "file": "inv_19.pdf",
+    "defect": "duplicate",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "TX/26-27/196",
+      "invoice_date": "2026-10-24",
+      "taxable_value": 30800.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1540.0,
+      "total_amount": 32340.0
+    }
+  },
+  {
+    "file": "inv_20.pdf",
+    "defect": "duplicate",
+    "expected_status": "NEEDS REVIEW",
+    "fields": {
+      "vendor_name": "Kathiawar Fasteners LLP",
+      "vendor_gstin": "24ZXCVB9876M1ZZ",
+      "buyer_gstin": "27ABCDE1234F1Z0",
+      "invoice_number": "INV/26-27/328",
+      "invoice_date": "2026-09-26",
+      "taxable_value": 4100.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 738.0,
+      "total_amount": 4838.0
+    }
+  }
+]
